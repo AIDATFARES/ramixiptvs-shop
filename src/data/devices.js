@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * Ramix IPTV runs inside player apps. A device counts as supported once a
+ * compatible player exists for it. `supported: false` hides it site-wide.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'A Fire TV stick goes into any spare HDMI port. Grab a player from the Amazon Appstore, type in your [Xtream or M3U login](/support/getting-started/#login-types) and an ordinary TV becomes an IPTV screen for very little money.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sony, TCL, Hisense, Philips, Chromecast with Google TV and NVIDIA Shield all download players from Google Play, the same store your [Android phone](/installation/android/) already uses.',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Tizen models need no extra box. Open Samsung Apps, pick a player, sign in and you are done. [LG sets](/installation/lg-tv/) work in nearly the same way.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'On webOS you add a player from the LG Content Store and stream Ramix IPTV straight on the TV, just like on a [Samsung](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'tvOS players and the Siri Remote give a tidy living-room setup, and many of the same apps also run on an [iPhone or iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'There is no app to install. Send us the MAC address printed under the box, then enter the portal address in the box settings. The [login types article](/support/getting-started/#login-types) explains how portals work.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Keep live TV in your pocket on iOS or iPadOS, then push it to the big screen through [Apple TV](/installation/apple-tv/) or AirPlay once you are home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android phones use the same players as [Android TV](/installation/android-tv/), so a single login covers both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Use a Microsoft Store player at your desk, or load your [M3U playlist](/support/getting-started/#login-types) into a desktop player like VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'A MacBook or iMac runs a Mac App Store player or VLC, set up in the same way as on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'TVs, sticks and set-top boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Computers' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
